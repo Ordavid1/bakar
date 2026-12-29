@@ -23,22 +23,22 @@
   "license": "ISC",
   "description": "Comprehensive guide for budget control in real estate projects - SEO optimized",
   "dependencies": {
-    "body-parser": "^1.20.2",
-    "compression": "^1.7.4",
+    "body-parser": "^1.20.9",
+    "compression": "^1.8.2",
     "dotenv": "^16.5.0",
     "ejs": "^3.1.10",
     "express": "^5.1.0",
     "helmet": "^7.1.0",
-    "nodemailer": "^7.0.3"
+    "nodemailer": "^10.1.4"
   },
   "devDependencies": {
     "nodemon": "^3.0.2",
-    "terser": "^5.26.0",
+    "terser": "^5.51.3",
     "clean-css-cli": "^5.6.3",
-    "postcss": "^8.4.32",
+    "postcss": "^8.5.35",
     "postcss-cli": "^11.0.0",
     "autoprefixer": "^10.4.16",
-    "cssnano": "^6.0.2"
+    "cssnano": "^10.3.0"
   },
   "engines": {
     "node": ">=18.0.0",
